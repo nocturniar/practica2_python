@@ -1,10 +1,12 @@
 def calcular_puntaje_ronda(scores):
+    # recibe los puntajes de una ronda y devuelve un diccionario con el total por cocinero
     return {
         cocinero: sum(judge.values())
         for cocinero, judge in scores.items()
     }
     
 def buscar_ganador(puntajes_ronda):
+     # devuelve el cocinero con mayor puntaje en la ronda
     return max(puntajes_ronda.items(), key=lambda elem: elem[1])    
     
 def actualizar_tabla(tabla, puntajes_ronda):
