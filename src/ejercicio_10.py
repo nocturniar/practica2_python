@@ -1,0 +1,28 @@
+def calcular_puntaje_ronda(scores):
+    return {
+        cocinero: sum(judge.values())
+        for cocinero, judge in scores.items()
+    }
+    
+def buscar_ganador(puntajes_ronda):
+    return max(puntajes_ronda.items(), key=lambda elem: elem[1])    
+    
+def actualizar_tabla(tabla, puntajes_ronda):
+    for cocinero, puntos in puntajes_ronda.items():
+        if cocinero not in tabla:
+            tabla[cocinero] = {
+                "total": 0,
+                "ganadas": 0,
+                "mejor": 0,
+                "rondas": 0
+            }
+        tabla[cocinero]["total"] += puntos
+        tabla[cocinero]["rondas"] += 1
+         
+        if puntos > tabla[cocinero]["mejor"]:
+            tabla[cocinero]["mejor"] = puntos
+        
+def imprimir_tabla(tabla):
+    for cocinero, datos in tabla.items():
+        print(f"{cocinero}: {datos['total']} pts")
+        
