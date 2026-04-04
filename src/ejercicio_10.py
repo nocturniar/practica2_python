@@ -40,6 +40,6 @@ def imprimir_tabla_final(tabla):
     for cocinero, datos in ordenados:
         promedio = datos["total"] / datos["rondas"]
         
-        print(f"{cocinero:<12}{datos["total"]:>}{datos["ganadas"]:>12}{datos["mejor"]:>10}{promedio:>12}")
+        print(f"{cocinero:<12}{datos['total']:>}{datos['ganadas']:>12}{datos['mejor']:>10}{promedio:>12}")
         print()
         print("--------------------------------------------------------")
