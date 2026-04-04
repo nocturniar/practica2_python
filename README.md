@@ -31,7 +31,7 @@ Por eso explico como crear un entorno virtual:
 
 **NOTA**: todos los comandos deben hacerse desde la terminal de vsc o cmd accediendo a la carpeta donde se va a trabajar
 
-- copiar los siguientes comandos:
+copiar los siguientes comandos:
 
 **Primero** python -m venv .venv
 
