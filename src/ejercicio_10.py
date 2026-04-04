@@ -7,12 +7,12 @@ def calcular_puntaje(scores):
         
     return resultado
 
-def buscar_ganador(puntajes_ronda):
+def buscar_ganador(puntajes_total):
      # devuelve el cocinero con mayor puntaje en la ronda
-    return max(puntajes_ronda.items(), key=lambda elem: elem[1])    
+    return max(puntajes_total.items(), key=lambda elem: elem[1])    
     
-def actualizar_tabla(tabla, puntajes_ronda):
-    for cocinero, puntos in puntajes_ronda.items():
+def actualizar_tabla(tabla, puntajes_total):
+    for cocinero, puntos in puntajes_total.items():
         if cocinero not in tabla:
             tabla[cocinero] = {
                 "total": 0,
