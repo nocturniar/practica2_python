@@ -29,13 +29,19 @@ Sin embargo, se utiliza Jupyter Notebooks para la ejecucion.
 
 Por eso explico como crear un entorno virtual:
 
-**PASOS**
-# NOTA: todos los comandos deben hacerse desde la terminal de vsc o cmd accediendo a la carpeta donde se va a trabajar
-**Primer paso** python -m venv .venv
-**Segundo paso** 
+**NOTA**: todos los comandos deben hacerse desde la terminal de vsc o cmd accediendo a la carpeta donde se va a trabajar
+
+- copiar los siguientes comandos:
+
+**Primero** python -m venv .venv
+
+
+**Segundo** 
 - PARA WINDOWS: venv\Scripts\activate
 - PARA LINUX/MAC: venv/bin/activate
-**Tercer paso** pip install jupyter
+
+
+**Tercero** pip install jupyter
 
 Para finalizar se debe clonar el repositorio:
 
