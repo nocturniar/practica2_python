@@ -9,15 +9,10 @@
 Este proyecto simula una competencia de cocina donde dstintos participantes son evaluados por jueces en varias rondas.
 En cada ronda se calculan los puntajes, se determina un ganador y se actualiza una tabla de posiciones general.
 
-proyecto/
-|
-|-- src/
-|  |_ ejercicio_10.py #funciones del programa
-|
-|-- notebooks/
-|   |_ prueba_ej10.ipynb #ejecución principal
-|
-|__ README.md
+## Contenidos
+**ejercicio_10.py**: contiene las funciones necesarias para el funcionamiento del programa.
+
+**prueba_ej10.ipynb**: contiene el programa principal donde se ejecuta el proyecto.
 
 ## REQUISITOS
 - Python 3.12.9
